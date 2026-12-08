@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Medical — Hospital Operations & Billing",
+  "description": "Comprehensive hospital management platform for electronic patient records, appointment scheduling, doctor-patient clinical messaging, and integrated card, UPI, and insurance billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
